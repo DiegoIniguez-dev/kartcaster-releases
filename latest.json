@@ -1,11 +1,11 @@
 {
-  "version": "2.5.6",
-  "notes": "KartCaster 2.5.6 \u2014 Clips autom\u00e1ticos opcionales de unos 20 s a 1080p30 con el sonido de reproducci\u00f3n del PC. Halloween solo del 1 de octubre al 2 de noviembre. Pixoo se mantiene. La ventana LIVE es solo video: para o\u00edr el juego, el audio de la captura debe estar ya monitoreado hacia el dispositivo de reproducci\u00f3n. Firma del actualizador (no Authenticode).",
-  "pub_date": "2026-11-10T02:02:59Z",
+  "version": "2.6.0",
+  "notes": "KartCaster 2.6.0 \u2014 Voz de Discord (beta) en Race Setup, solo para miembros de nuestro server, con volumen seg\u00fan la posici\u00f3n. Party sigue compartiendo posiciones, sin voces duplicadas. LIVE m\u00e1s ligero: si activas clips autom\u00e1ticos, ffmpeg ya no corre toda la carrera; se enciende solo al guardar un momento (~20 s H.264). Firma del actualizador (no Authenticode).",
+  "pub_date": "2026-11-23T22:01:44Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQ0p2SlVOUDhHZDNpZjNEUk9EMWNWM0wwNGk4ckpJVkxSWmtpeVZVYit3OUVISUlZNEF1cEI1TzVRTUNSem5XcVlKSUkxMVhJSThTbEZaMEpqenE1dkZLc3VBN0pGRFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0Mjc1ODIxCWZpbGU6S2FydENhc3RlciAyXzIuNS42X3g2NC1zZXR1cC5leGUKeldSUnNUZFY4UlVzV1F1RkhOQWpVRXVNWStJZzhibjNLbG1MTkdyVWxEUnhzblFBVW5HbTRtVTNPWVYxRnVUV09aOXZtVWthTjJXRFJ2cTVlcThrQXc9PQo=",
-      "url": "https://github.com/DiegoIniguez-dev/kartcaster-releases/releases/download/v2.5.6/KartCaster.2_2.5.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQ0p2SlVOUDhHZDZHM2o2Q2RnZjdyYWt2YXhQTjBsT0N5Nm5sSVFLRHlRUWMyWmcvQi8vcktzdmxZSzNrZExtR1pXT0FHSEtyMTdFVXFSQmVseWxkd2FqRHR4LzVYdlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDcwNTY0CWZpbGU6S2FydENhc3RlciAyXzIuNi4wX3g2NC1zZXR1cC5leGUKRlpSeTJGeXlIcWRsVG5pQmtuWHE2VDZxMUZ6ZzR6VmVsQ1d3bXY1UFBCVWE3bk9oc0s3Mm9sNkJCQWQ2QUo3NGh3MCtWVVN0YmRqVzB6dldWMG8vQnc9PQo=",
+      "url": "https://github.com/DiegoIniguez-dev/kartcaster-releases/releases/download/v2.6.0/KartCaster.2_2.6.0_x64-setup.exe"
     }
   }
 }
