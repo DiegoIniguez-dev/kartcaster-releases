@@ -1,11 +1,11 @@
 {
-  "version": "2.8.0",
-  "notes": "2.8.0: Asistente de Ense\u00f1ar para juegos nuevos (probado en SuperTuxKart y Sonic Racing CrossWorlds): preguntas agrupadas, \"Aprender de mi \u00faltima carrera\" y \"Entrenar con lo nuevo\".\n2.8.0: El guardia de entrenamiento es m\u00e1s justo: no instala a ciegas si algo sale peor, te avisa qu\u00e9 lugares confunde y te pide m\u00e1s ejemplos de esos pares.\n2.8.0: Al dar START te avisa si la resoluci\u00f3n no coincide, y START nunca se bloquea por los power-ups.\n\nFirma del actualizador (no Authenticode).",
-  "pub_date": "2026-12-02T21:32:09Z",
+  "version": "2.8.1",
+  "notes": "2.8.1: La ventana LIVE ya abre con o sin modo overlay, y ya no avisa que tu juego está en 960×540 cuando Mario Kart (y los demás) traen su propia resolución.\n2.8.1: Los clips se guardan con tu tarjeta de video (AMD, NVIDIA o Intel) sin trabar el juego; un clip de unos 20 segundos pesa como 30 MB.\n2.8.1: Ventana opcional para stream (fondo verde) para OBS o TikTok LIVE Studio. Los power-ups se pueden dejar apagados y prenderlos después, y Enseñar te dice qué lugares faltan.\n\nFirma del actualizador (no Authenticode).",
+  "pub_date": "2026-12-03T17:53:31Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQ0p2SlVOUDhHZDlPNjVqWTVybFl5eXJTNmQvMGlEMXNWODRsWThhVjFjSGcwcHJBYlZJaUQ3dTRLSStNOUpPMnBiL3h3TUZENWpkSUUveGRaK01OQUVrNnM4V0d4ZUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ1Njk5CWZpbGU6S2FydENhc3RlciAyXzIuOC4wX3g2NC1zZXR1cC5leGUKaVJrTGFmUFd6dnBlR2RMTzVzamRnREVqTnFnWGdSY0RlMjNxL1NoSUljQlM1b0pEUUl6RnAwM1F4R3ptemo5K1AvclAxZGNVUk1pNEtER0NQYTlRQWc9PQo=",
-      "url": "https://github.com/DiegoIniguez-dev/kartcaster-releases/releases/download/v2.8.0/KartCaster.2_2.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQ0p2SlVOUDhHZDZ5b25BS29rYXpDbkU5SWhTRDhaUHBWeEtqZDNEY25Tejh0bnAzSFdSNFVMR3RnQkxFeEFtdWJPUUFUVGdNbW1QeGZydndVVVZ2ZEJ0S1FOcWpVcmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE5NTU5CWZpbGU6S2FydENhc3RlciAyXzIuOC4xX3g2NC1zZXR1cC5leGUKOEVQRTRUNWlqazJaYllLcEZNbXlwcGNkQi9NZFhVejRoK3VnZFF2a09qSElNbzRoai9BWWxJMkJTdk4vaFZCOG1ZQ0tKQ01EUWR4V1JsWHd3ZnZIRFE9PQo=",
+      "url": "https://github.com/DiegoIniguez-dev/kartcaster-releases/releases/download/v2.8.1/KartCaster.2_2.8.1_x64-setup.exe"
     }
   }
 }
